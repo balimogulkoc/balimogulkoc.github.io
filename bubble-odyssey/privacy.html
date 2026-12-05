@@ -36,26 +36,27 @@
   <main class="page-pad">
     <!-- ============================== ENGLISH ============================== -->
     <article class="paper" lang="en">
-      <p class="muted">Effective date: 22 November 2026</p>
-      <p>This policy explains what information the Bubble Odyssey mobile game ("the game") and the services built into it collect, why, and what choices you have. The game is published by <strong>Velaris Labs</strong> ("we", "us"). Questions: <a href="mailto:velarislabstudio@gmail.com">velarislabstudio@gmail.com</a>.</p>
+      <p class="muted">Effective date: 6 December 2026</p>
+      <p>This policy explains what information the Bubble Odyssey mobile game ("the game") and the services built into it collect, why, and what choices you have. It covers the game on Android (Google Play) and on iPhone and iPad (App Store); where the two differ, this policy says so. The game is published by <strong>Velaris Labs</strong> ("we", "us"). Questions: <a href="mailto:velarislabstudio@gmail.com">velarislabstudio@gmail.com</a>.</p>
 
       <h3>The short version</h3>
       <ul class="summary">
         <li>You do not need an account. We do not ask for your real name, email, phone number, contacts, photos or location.</li>
-        <li>Your progress (levels, stars, coins, settings) is saved on your device. If you are signed in with Google Play Games, a private copy is also backed up so you can get it back on a new phone.</li>
-        <li>Signing in with <strong>Google Play Games</strong> is optional. If you join the in-game <strong>leaderboard</strong>, we store the leaderboard name you choose with your total stars and completed levels, and other players can see them. You can leave the leaderboard at any time.</li>
-        <li>The game shows ads through <strong>Google AdMob</strong> and measures how the game is played with <strong>Google Analytics for Firebase</strong>. These Google services process device identifiers as described below.</li>
+        <li>Your progress (levels, stars, coins, settings) is saved on your device. On Android, if you are signed in with Google Play Games, a private copy is also backed up so you can get it back on a new phone. On iPhone and iPad, the copy is kept in your own iCloud account, which we cannot access. You can turn backups off and delete them in <em>Settings → Cloud backup</em>.</li>
+        <li>Signing in with <strong>Google Play Games</strong> (Android) or <strong>Game Center</strong> (iPhone and iPad) is optional. If you join the in-game <strong>leaderboard</strong>, we store the leaderboard name you choose with your total stars and completed levels, and other players can see them. You can leave the leaderboard at any time.</li>
+        <li>The game shows ads through <strong>Google AdMob</strong> and measures how the game is played with <strong>Google Analytics for Firebase</strong>. These Google services process device identifiers as described below. On iPhone and iPad, the Advertising Identifier (IDFA) is used only if you allow tracking when iOS asks.</li>
         <li>In the EEA, the UK and Switzerland you are asked for consent before personalised ads are shown, and you can change your choice at any time in <em>Settings → Privacy choices</em>.</li>
       </ul>
 
       <h3>1. Information stored on your device</h3>
-      <p>Game progress, coins, boosters, lives, daily-reward and settings data are stored locally on your device. If you are not signed in with Google Play Games, we do not receive this data, and uninstalling the game or clearing its data deletes it. If you are signed in, a copy is backed up as described in section 1b.</p>
+      <p>Game progress, coins, boosters, lives, daily-reward and settings data are stored locally on your device. Uninstalling the game or clearing its data deletes this local copy. On Android, if you are signed in with Google Play Games, a copy is backed up as described in section 1b; if you are not, we do not receive this data. On iPhone and iPad, a copy is kept in your own iCloud account (section 1b), and we never receive it.</p>
 
       <h3>1a. Leaderboard (optional)</h3>
-      <p>If you sign in with Google Play Games and pick a leaderboard name, we store a leaderboard entry in Google Cloud Firestore (servers in Frankfurt, Germany): the name you chose, your total stars, your number of completed levels, the time of the last update and a Firebase user ID linked to your Play Games account. Your name, stars and level count are shown to every player who opens the leaderboard. Pick a name that does not reveal who you are. You can change the name, or delete the entry and its user ID, in the game: <em>Leaderboard → pencil → Leave the leaderboard</em>. You can also email us to have it deleted. Names that are offensive or impersonate others may be removed.</p>
+      <p>If you sign in with Google Play Games (Android) or Game Center (iPhone and iPad) and pick a leaderboard name, we store a leaderboard entry in Google Cloud Firestore (servers in Frankfurt, Germany): the name you chose, your total stars, your number of completed levels, the time of the last update and a Firebase user ID linked to your Play Games or Game Center account. Your name, stars and level count are shown to every player who opens the leaderboard. Pick a name that does not reveal who you are. You can change the name, or delete the entry and its user ID, in the game: <em>Leaderboard → pencil → Leave the leaderboard</em>. You can also email us to have it deleted. Names that are offensive or impersonate others may be removed.</p>
 
-      <h3>1b. Progress backup (Google Play Games players)</h3>
-      <p>From version 1.0.7, while you are signed in with Google Play Games, the game automatically keeps a copy of its data (level progress, stars, coins, boosters, lives, daily-reward and settings data) and the time of the last update in Google Cloud Firestore (servers in Frankfurt, Germany), under a Firebase user ID linked to your Play Games account. This lets you restore your progress on a new phone. Only you can read the backup; other players never see it. You can delete the backup and stop backups at any time in the game: <em>Settings → Cloud backup</em>. If you have no leaderboard entry, this also deletes the Firebase user ID. Leaving the leaderboard deletes the backup and turns backups off too. Backups stay off on your device until you turn them back on or reinstall the game. You can also email us to have a backup deleted.</p>
+      <h3>1b. Progress backup</h3>
+      <p><strong>Android:</strong> from version 1.0.7, while you are signed in with Google Play Games, the game automatically keeps a copy of its data (level progress, stars, coins, boosters, lives, daily-reward and settings data) and the time of the last update in Google Cloud Firestore (servers in Frankfurt, Germany), under a Firebase user ID linked to your Play Games account. This lets you restore your progress on a new phone. Only you can read the backup; other players never see it. You can delete the backup and stop backups at any time in the game: <em>Settings → Cloud backup</em>. If you have no leaderboard entry, this also deletes the Firebase user ID. Leaving the leaderboard deletes the backup and turns backups off too. Backups stay off on your device until you turn them back on or reinstall the game. You can also email us to have a backup deleted.</p>
+      <p><strong>iPhone and iPad:</strong> the game keeps the same copy, with your level count, total stars and the time of the last update, in your own iCloud account (Apple's iCloud key-value storage). No sign-in is needed, and the copy is never sent to us: we cannot read it, and it is not stored in our database. It lets you restore your progress on a new iPhone or iPad signed in to the same Apple Account. The first copy is made after you complete your first level. You can delete the backup and stop backups at any time in the game: <em>Settings → Cloud backup</em>. Leaving the leaderboard does not affect it.</p>
 
       <h3>2. Information processed by third-party services</h3>
       <div class="table-scroll">
@@ -63,12 +64,12 @@
           <tr><th>Service</th><th>What it processes</th><th>Why</th></tr>
           <tr>
             <td>Google AdMob (including the User Messaging Platform)</td>
-            <td>Advertising ID, IP address, device and app information (model, OS version, language), ad interactions, consent choice</td>
+            <td>Advertising ID (on iPhone and iPad, only if you allow tracking) and other device identifiers, IP address, device and app information (model, OS version, language), ad interactions, consent choice</td>
             <td>Showing ads, measuring them, preventing fraud, and recording your consent choice</td>
           </tr>
           <tr>
             <td>Google Analytics for Firebase</td>
-            <td>App instance ID, Advertising ID (where permitted), game events such as level started / won / failed, booster use, device model, OS version, approximate country, approximate device memory class, and the source and campaign of the Google Play link you installed the game from (for example "instagram" or "google_ads"; ad click identifiers are not kept)</td>
+            <td>App instance ID, Advertising ID (where permitted), game events such as level started / won / failed, booster use, device model, OS version, approximate country, approximate device memory class, and the source and campaign of the Google Play link you installed the game from (for example "instagram" or "google_ads"; ad click identifiers are not kept). On iPhone and iPad, Analytics collects neither the Advertising Identifier nor the identifier for vendors; there is no install link to read, so the install source only says whether the game came from the App Store or TestFlight, and the memory class is not available.</td>
             <td>Understanding how the game is played so we can balance levels and fix problems, and seeing which channels bring players who enjoy the game</td>
           </tr>
           <tr>
@@ -77,51 +78,68 @@
             <td>Adjusting game settings (for example level difficulty) without an update</td>
           </tr>
           <tr>
-            <td>Google Play Games Services</td>
+            <td>Google Play Games Services (Android)</td>
             <td>Play Games player ID and gamer name, achievements and scores (only if you sign in)</td>
             <td>Achievements, Play Games leaderboards and signing in to the in-game leaderboard</td>
           </tr>
           <tr>
-            <td>Firebase Authentication and Cloud Firestore</td>
-            <td>Firebase user ID linked to your Play Games account; a copy of your game data (while signed in with Play Games); leaderboard name, total stars, completed levels (only if you join the leaderboard)</td>
-            <td>Running the progress backup and the in-game leaderboard</td>
+            <td>Apple Game Center (iPhone and iPad)</td>
+            <td>Game Center player ID and nickname, achievements and scores (only if you sign in)</td>
+            <td>Achievements, Game Center leaderboards and signing in to the in-game leaderboard</td>
           </tr>
           <tr>
-            <td>Google Play Billing</td>
+            <td>Firebase Authentication and Cloud Firestore</td>
+            <td>Firebase user ID linked to your Play Games or Game Center account; a copy of your game data (Android, while signed in with Play Games); leaderboard name, total stars, completed levels (only if you join the leaderboard)</td>
+            <td>Running the progress backup (Android) and the in-game leaderboard</td>
+          </tr>
+          <tr>
+            <td>Apple iCloud (iPhone and iPad)</td>
+            <td>Your progress backup (levels, stars, coins, boosters, settings), kept in your own iCloud account; we cannot access it</td>
+            <td>Restoring your progress on a new iPhone or iPad</td>
+          </tr>
+          <tr>
+            <td>Google Play Billing (Android)</td>
             <td>Purchase details (product, purchase token, order status). Payment details stay with Google; we never see them.</td>
             <td>Delivering in-app purchases such as coins or removing ads</td>
           </tr>
           <tr>
-            <td>Google Play Install Referrer and In-App Review</td>
+            <td>Apple App Store (iPhone and iPad)</td>
+            <td>In-app purchases: purchase details (product, transaction ID, purchase status); payment details stay with Apple, and we never see them. Rating prompt: nothing is sent to us; your rating and review go directly to the App Store.</td>
+            <td>Delivering in-app purchases such as coins or removing ads; letting you rate the game without leaving it</td>
+          </tr>
+          <tr>
+            <td>Google Play Install Referrer and In-App Review (Android)</td>
             <td>Install Referrer: the referrer text of the Play link you installed from, read once after installation and kept on your device in shortened form (source, medium, campaign). In-App Review: nothing is sent to us; your rating and review go directly to Google Play.</td>
             <td>Measuring where players come from; letting you rate the game without leaving it</td>
           </tr>
         </table>
       </div>
-      <p>These services are provided by Google LLC / Google Ireland Ltd. Their processing is governed by Google's terms and policies: <a href="https://policies.google.com/privacy" rel="noopener">Google Privacy Policy</a>, <a href="https://policies.google.com/technologies/partner-sites" rel="noopener">How Google uses information from apps that use its services</a>, <a href="https://firebase.google.com/support/privacy" rel="noopener">Firebase privacy</a>. Data may be processed on servers outside your country, including in the United States.</p>
+      <p>These services are provided by Google LLC / Google Ireland Ltd. Their processing is governed by Google's terms and policies: <a href="https://policies.google.com/privacy" rel="noopener">Google Privacy Policy</a>, <a href="https://policies.google.com/technologies/partner-sites" rel="noopener">How Google uses information from apps that use its services</a>, <a href="https://firebase.google.com/support/privacy" rel="noopener">Firebase privacy</a>. Apple services (Game Center, iCloud, the App Store) are provided by Apple Inc. and governed by the <a href="https://www.apple.com/legal/privacy/" rel="noopener">Apple Privacy Policy</a>. Data may be processed on servers outside your country, including in the United States.</p>
+      <p>Daily reminders are local notifications scheduled on your device. No push notification service is used, and no notification token is collected.</p>
 
       <h3>3. Advertising and your choices</h3>
       <ul>
         <li><strong>EEA, UK, Switzerland:</strong> on first launch a consent form (Google's User Messaging Platform) lets you accept or reject personalised ads. If you reject, you may still see non-personalised ads. You can reopen the form in <em>Settings → Privacy choices</em>.</li>
-        <li><strong>Everywhere:</strong> you can reset or delete your Advertising ID, or opt out of ads personalisation, in your Android settings (<em>Settings → Google → Ads</em> or <em>Settings → Privacy → Ads</em>).</li>
+        <li><strong>iPhone and iPad:</strong> after the consent step, iOS asks once whether the game may track you. If you do not allow it, ads are still shown but do not use the Advertising Identifier (IDFA). You can change this at any time in <em>Settings → Privacy &amp; Security → Tracking</em>.</li>
+        <li><strong>Android:</strong> you can reset or delete your Advertising ID, or opt out of ads personalisation, in your Android settings (<em>Settings → Google → Ads</em> or <em>Settings → Privacy → Ads</em>).</li>
         <li>Google Analytics starts collecting only after your consent choice has been applied. In the EEA, the UK and Switzerland, if you decline, Analytics stores no identifiers on your device.</li>
         <li>Rewarded videos (for example extra shots) are always optional.</li>
       </ul>
 
       <h3>4. Legal bases (EEA/UK)</h3>
-      <p>Personalised advertising relies on your consent. Non-personalised advertising, analytics, fraud prevention and remote configuration rely on our legitimate interest in running, funding and improving a free game. The leaderboard and in-app purchases are processed to provide the features you choose to use. The progress backup relies on our legitimate interest in keeping your progress safe.</p>
+      <p>Personalised advertising relies on your consent. Non-personalised advertising, analytics, fraud prevention and remote configuration rely on our legitimate interest in running, funding and improving a free game. The leaderboard and in-app purchases are processed to provide the features you choose to use. The progress backup on Android relies on our legitimate interest in keeping your progress safe; on iPhone and iPad the backup is kept in your own iCloud account and is not processed by us.</p>
 
       <h3>5. Children</h3>
       <p>The game is not directed at children under 13, and we do not knowingly collect personal information from children under 13. If you believe a child has provided personal information, contact us and we will help remove it.</p>
 
       <h3>6. Retention</h3>
-      <p>Local game data stays on your device until you uninstall the game or clear its data. Analytics data is kept according to the retention period configured in Google Analytics (at most 14 months). Ad-related data is retained by Google according to its own policies. A leaderboard entry is kept until you leave the leaderboard or ask us to delete it. A progress backup is kept until you turn backups off, leave the leaderboard or ask us to delete it, and is replaced each time the game backs up.</p>
+      <p>Local game data stays on your device until you uninstall the game or clear its data. Analytics data is kept according to the retention period configured in Google Analytics (at most 14 months). Ad-related data is retained by Google according to its own policies. A leaderboard entry is kept until you leave the leaderboard or ask us to delete it. A progress backup on Android is kept until you turn backups off, leave the leaderboard or ask us to delete it, and is replaced each time the game backs up. On iPhone and iPad, the backup stays in your iCloud account, also after you uninstall the game, until you turn backups off in the game, which deletes it; it is replaced each time the game backs up.</p>
 
       <h3>7. Your rights</h3>
-      <p>Depending on where you live (for example under the GDPR or Turkey's Law No. 6698 on the Protection of Personal Data, "KVKK"), you may have the right to access, correct, delete, restrict or object to the processing of your personal data, to withdraw consent, and to complain to a data protection authority. The only data we hold about you is your progress backup, if you signed in with Play Games, and your leaderboard entry, if you created one: you can change or delete the entry and delete the backup in the game, or email us about either. Other requests are best handled through the controls above or directly with Google; if you need help, email us.</p>
+      <p>Depending on where you live (for example under the GDPR or Turkey's Law No. 6698 on the Protection of Personal Data, "KVKK"), you may have the right to access, correct, delete, restrict or object to the processing of your personal data, to withdraw consent, and to complain to a data protection authority. The only data we hold about you is your progress backup, if you signed in with Play Games on Android (on iPhone and iPad the backup is in your own iCloud account, not with us), and your leaderboard entry, if you created one with Play Games or Game Center: you can change or delete the entry and delete the backup in the game, or email us about either. Other requests are best handled through the controls above or directly with Google or Apple; if you need help, email us.</p>
 
       <h3>8. Security</h3>
-      <p>Data sent to Google services is transmitted over encrypted connections. Leaderboard entries and progress backups are stored in Google Cloud Firestore; security rules let each player write only their own entry and read only their own backup.</p>
+      <p>Data sent to Google and Apple services is transmitted over encrypted connections. Leaderboard entries and Android progress backups are stored in Google Cloud Firestore; security rules let each player write only their own entry and read only their own backup. On iPhone and iPad, the progress backup is stored by Apple in your iCloud account.</p>
 
       <h3>9. Changes</h3>
       <p>We may update this policy, for example when we add new features or services. The effective date above shows the latest version. Significant changes will also be announced in the game.</p>
@@ -132,26 +150,27 @@
 
     <!-- ============================== TÜRKÇE ============================== -->
     <article class="paper" lang="tr">
-      <p class="muted">Yürürlük tarihi: 22 Kasım 2026</p>
-      <p>Bu politika, Bubble Odyssey mobil oyununun ("oyun") ve oyuna eklenmiş hizmetlerin hangi bilgileri, neden topladığını ve senin hangi seçeneklere sahip olduğunu açıklar. Oyunun yayıncısı <strong>Velaris Labs</strong>'tir ("biz"). Sorular için: <a href="mailto:velarislabstudio@gmail.com">velarislabstudio@gmail.com</a>.</p>
+      <p class="muted">Yürürlük tarihi: 6 Aralık 2026</p>
+      <p>Bu politika, Bubble Odyssey mobil oyununun ("oyun") ve oyuna eklenmiş hizmetlerin hangi bilgileri, neden topladığını ve senin hangi seçeneklere sahip olduğunu açıklar. Oyunun Android (Google Play) ve iPhone ile iPad (App Store) sürümlerini kapsar; ikisinin farklı olduğu yerlerde bunu belirtir. Oyunun yayıncısı <strong>Velaris Labs</strong>'tir ("biz"). Sorular için: <a href="mailto:velarislabstudio@gmail.com">velarislabstudio@gmail.com</a>.</p>
 
       <h3>Kısaca</h3>
       <ul class="summary">
         <li>Hesap açman gerekmez. Gerçek adını, e-postanı, telefon numaranı, rehberini, fotoğraflarını veya konumunu istemeyiz.</li>
-        <li>İlerlemen (seviyeler, yıldızlar, altınlar, ayarlar) cihazında saklanır. Google Play Games ile giriş yaptıysan, yeni telefonda geri alabilmen için gizli bir yedeği de tutulur.</li>
-        <li><strong>Google Play Games</strong> ile giriş isteğe bağlıdır. Oyun içi <strong>sıralamaya</strong> katılırsan seçtiğin sıralama adını, toplam yıldızını ve tamamladığın seviye sayısını saklarız; bunları diğer oyuncular görebilir. Sıralamadan istediğin zaman çıkabilirsin.</li>
-        <li>Oyun reklamları <strong>Google AdMob</strong> ile gösterir ve oyunun nasıl oynandığını <strong>Google Analytics for Firebase</strong> ile ölçer. Bu Google hizmetleri aşağıda açıklandığı şekilde cihaz tanımlayıcılarını işler.</li>
+        <li>İlerlemen (seviyeler, yıldızlar, altınlar, ayarlar) cihazında saklanır. Android'de Google Play Games ile giriş yaptıysan, yeni telefonda geri alabilmen için gizli bir yedeği de tutulur. iPhone ve iPad'de bu yedek, bizim erişemediğimiz kendi iCloud hesabında durur. Yedeklemeyi <em>Ayarlar → Bulut yedeği</em> bölümünden kapatıp yedeği silebilirsin.</li>
+        <li><strong>Google Play Games</strong> (Android) veya <strong>Game Center</strong> (iPhone ve iPad) ile giriş isteğe bağlıdır. Oyun içi <strong>sıralamaya</strong> katılırsan seçtiğin sıralama adını, toplam yıldızını ve tamamladığın seviye sayısını saklarız; bunları diğer oyuncular görebilir. Sıralamadan istediğin zaman çıkabilirsin.</li>
+        <li>Oyun reklamları <strong>Google AdMob</strong> ile gösterir ve oyunun nasıl oynandığını <strong>Google Analytics for Firebase</strong> ile ölçer. Bu Google hizmetleri aşağıda açıklandığı şekilde cihaz tanımlayıcılarını işler. iPhone ve iPad'de reklam kimliği (IDFA) yalnızca iOS sorduğunda takibe izin verirsen kullanılır.</li>
         <li>AEA, Birleşik Krallık ve İsviçre'de kişiselleştirilmiş reklamlardan önce onayın istenir. Seçimini istediğin zaman <em>Ayarlar → Gizlilik tercihleri</em> bölümünden değiştirebilirsin.</li>
       </ul>
 
       <h3>1. Cihazında saklanan bilgiler</h3>
-      <p>Oyun ilerlemesi, altınlar, güçlendiriciler, canlar, günlük ödül ve ayar bilgileri cihazında saklanır. Google Play Games ile giriş yapmadıysan bu bilgiler bize gönderilmez; oyunu kaldırmak veya verilerini temizlemek onları siler. Giriş yaptıysan bir kopyası 1b bölümünde anlatıldığı gibi yedeklenir.</p>
+      <p>Oyun ilerlemesi, altınlar, güçlendiriciler, canlar, günlük ödül ve ayar bilgileri cihazında saklanır. Oyunu kaldırmak veya verilerini temizlemek bu yerel kopyayı siler. Android'de Google Play Games ile giriş yaptıysan bir kopyası 1b bölümünde anlatıldığı gibi yedeklenir; giriş yapmadıysan bu bilgiler bize gönderilmez. iPhone ve iPad'de bir kopyası kendi iCloud hesabında tutulur (1b bölümü), bize hiç gönderilmez.</p>
 
       <h3>1a. Sıralama (isteğe bağlı)</h3>
-      <p>Google Play Games ile giriş yapıp bir sıralama adı seçersen Google Cloud Firestore'da (sunucular Frankfurt, Almanya) bir sıralama kaydı tutarız: seçtiğin ad, toplam yıldızın, tamamladığın seviye sayısı, son güncelleme zamanı ve Play Games hesabına bağlı bir Firebase kullanıcı kimliği. Adın, yıldızların ve seviye sayın sıralamayı açan her oyuncuya gösterilir. Kim olduğunu belli etmeyen bir ad seç. Adını oyunda değiştirebilir, kaydını ve kullanıcı kimliğini silebilirsin: <em>Sıralama → kalem → Sıralamadan çık</em>. Silinmesi için bize e-posta da gönderebilirsin. Hakaret içeren veya başkasını taklit eden adlar kaldırılabilir.</p>
+      <p>Google Play Games (Android) veya Game Center (iPhone ve iPad) ile giriş yapıp bir sıralama adı seçersen Google Cloud Firestore'da (sunucular Frankfurt, Almanya) bir sıralama kaydı tutarız: seçtiğin ad, toplam yıldızın, tamamladığın seviye sayısı, son güncelleme zamanı ve Play Games veya Game Center hesabına bağlı bir Firebase kullanıcı kimliği. Adın, yıldızların ve seviye sayın sıralamayı açan her oyuncuya gösterilir. Kim olduğunu belli etmeyen bir ad seç. Adını oyunda değiştirebilir, kaydını ve kullanıcı kimliğini silebilirsin: <em>Sıralama → kalem → Sıralamadan çık</em>. Silinmesi için bize e-posta da gönderebilirsin. Hakaret içeren veya başkasını taklit eden adlar kaldırılabilir.</p>
 
-      <h3>1b. İlerleme yedeği (Google Play Games oyuncuları)</h3>
-      <p>1.0.7 sürümünden itibaren, Google Play Games ile girişliyken oyun, verilerinin bir kopyasını (seviye ilerlemesi, yıldızlar, altınlar, güçlendiriciler, canlar, günlük ödül ve ayar bilgileri) ve son güncelleme zamanını, Play Games hesabına bağlı bir Firebase kullanıcı kimliğiyle Google Cloud Firestore'da (sunucular Frankfurt, Almanya) otomatik olarak saklar. Böylece ilerlemeni yeni telefonda geri alabilirsin. Yedeği yalnızca sen okuyabilirsin, diğer oyuncular göremez. Yedeği silip yedeklemeyi istediğin zaman oyundan durdurabilirsin: <em>Ayarlar → Bulut yedeği</em>. Sıralama kaydın yoksa bu işlem Firebase kullanıcı kimliğini de siler. Sıralamadan çıkmak da yedeği siler ve yedeklemeyi kapatır. Yedekleme, yeniden açana veya oyunu yeniden kurana kadar cihazında kapalı kalır. Yedeğin silinmesi için bize e-posta da gönderebilirsin.</p>
+      <h3>1b. İlerleme yedeği</h3>
+      <p><strong>Android:</strong> 1.0.7 sürümünden itibaren, Google Play Games ile girişliyken oyun, verilerinin bir kopyasını (seviye ilerlemesi, yıldızlar, altınlar, güçlendiriciler, canlar, günlük ödül ve ayar bilgileri) ve son güncelleme zamanını, Play Games hesabına bağlı bir Firebase kullanıcı kimliğiyle Google Cloud Firestore'da (sunucular Frankfurt, Almanya) otomatik olarak saklar. Böylece ilerlemeni yeni telefonda geri alabilirsin. Yedeği yalnızca sen okuyabilirsin, diğer oyuncular göremez. Yedeği silip yedeklemeyi istediğin zaman oyundan durdurabilirsin: <em>Ayarlar → Bulut yedeği</em>. Sıralama kaydın yoksa bu işlem Firebase kullanıcı kimliğini de siler. Sıralamadan çıkmak da yedeği siler ve yedeklemeyi kapatır. Yedekleme, yeniden açana veya oyunu yeniden kurana kadar cihazında kapalı kalır. Yedeğin silinmesi için bize e-posta da gönderebilirsin.</p>
+      <p><strong>iPhone ve iPad:</strong> oyun aynı kopyayı, seviye sayın, toplam yıldızın ve son güncelleme zamanıyla birlikte kendi iCloud hesabında (Apple'ın iCloud anahtar-değer deposu) tutar. Giriş gerekmez ve kopya bize hiç gönderilmez: onu okuyamayız, veritabanımızda da saklanmaz. Böylece ilerlemeni aynı Apple Hesabı'yla girilmiş yeni bir iPhone veya iPad'de geri alabilirsin. İlk kopya, ilk seviyeyi tamamladıktan sonra alınır. Yedeği silip yedeklemeyi istediğin zaman oyundan durdurabilirsin: <em>Ayarlar → Bulut yedeği</em>. Sıralamadan çıkmak bu yedeği etkilemez.</p>
 
       <h3>2. Üçüncü taraf hizmetlerin işlediği bilgiler</h3>
       <div class="table-scroll">
@@ -159,12 +178,12 @@
           <tr><th>Hizmet</th><th>İşlenen bilgiler</th><th>Amaç</th></tr>
           <tr>
             <td>Google AdMob (Kullanıcı Mesajlaşma Platformu dahil)</td>
-            <td>Reklam kimliği, IP adresi, cihaz ve uygulama bilgileri (model, işletim sistemi sürümü, dil), reklam etkileşimleri, onay tercihi</td>
+            <td>Reklam kimliği (iPhone ve iPad'de yalnızca takibe izin verirsen) ve diğer cihaz tanımlayıcıları, IP adresi, cihaz ve uygulama bilgileri (model, işletim sistemi sürümü, dil), reklam etkileşimleri, onay tercihi</td>
             <td>Reklam göstermek ve ölçmek, sahteciliği önlemek, onay tercihini kaydetmek</td>
           </tr>
           <tr>
             <td>Google Analytics for Firebase</td>
-            <td>Uygulama örneği kimliği, izin verilen durumlarda reklam kimliği, seviye başladı / kazanıldı / kaybedildi ve güçlendirici kullanımı gibi oyun olayları, cihaz modeli, işletim sistemi sürümü, yaklaşık ülke, cihazın yaklaşık bellek sınıfı ve oyunu kurduğun Google Play bağlantısının kaynağı ile kampanyası (ör. "instagram" veya "google_ads"; reklam tıklama kimlikleri saklanmaz)</td>
+            <td>Uygulama örneği kimliği, izin verilen durumlarda reklam kimliği, seviye başladı / kazanıldı / kaybedildi ve güçlendirici kullanımı gibi oyun olayları, cihaz modeli, işletim sistemi sürümü, yaklaşık ülke, cihazın yaklaşık bellek sınıfı ve oyunu kurduğun Google Play bağlantısının kaynağı ile kampanyası (ör. "instagram" veya "google_ads"; reklam tıklama kimlikleri saklanmaz). iPhone ve iPad'de Analytics ne reklam kimliğini ne de satıcı kimliğini (IDFV) toplar; okunacak bir kurulum bağlantısı olmadığından kurulum kaynağı yalnızca oyunun App Store'dan mı TestFlight'tan mı geldiğini söyler, bellek sınıfı da bilinmez.</td>
             <td>Oyunun nasıl oynandığını anlayıp seviyeleri dengelemek ve hataları düzeltmek, ve oyunu sevecek oyuncuları hangi kanalların getirdiğini görmek</td>
           </tr>
           <tr>
@@ -173,51 +192,68 @@
             <td>Oyun ayarlarını (ör. seviye zorluğu) güncelleme gerektirmeden düzenlemek</td>
           </tr>
           <tr>
-            <td>Google Play Games Hizmetleri</td>
+            <td>Google Play Games Hizmetleri (Android)</td>
             <td>Play Games oyuncu kimliği ve oyuncu adı, başarılar ve skorlar (yalnızca giriş yaparsan)</td>
             <td>Başarılar, Play Games sıralamaları ve oyun içi sıralamaya giriş</td>
           </tr>
           <tr>
-            <td>Firebase Authentication ve Cloud Firestore</td>
-            <td>Play Games hesabına bağlı Firebase kullanıcı kimliği; oyun verilerinin kopyası (Play Games ile girişliyken); sıralama adı, toplam yıldız, tamamlanan seviye sayısı (yalnızca sıralamaya katılırsan)</td>
-            <td>İlerleme yedeğini ve oyun içi sıralamayı çalıştırmak</td>
+            <td>Apple Game Center (iPhone ve iPad)</td>
+            <td>Game Center oyuncu kimliği ve takma adı, başarılar ve skorlar (yalnızca giriş yaparsan)</td>
+            <td>Başarılar, Game Center sıralamaları ve oyun içi sıralamaya giriş</td>
           </tr>
           <tr>
-            <td>Google Play Faturalandırma</td>
+            <td>Firebase Authentication ve Cloud Firestore</td>
+            <td>Play Games veya Game Center hesabına bağlı Firebase kullanıcı kimliği; oyun verilerinin kopyası (Android'de, Play Games ile girişliyken); sıralama adı, toplam yıldız, tamamlanan seviye sayısı (yalnızca sıralamaya katılırsan)</td>
+            <td>İlerleme yedeğini (Android) ve oyun içi sıralamayı çalıştırmak</td>
+          </tr>
+          <tr>
+            <td>Apple iCloud (iPhone ve iPad)</td>
+            <td>İlerleme yedeğin (seviyeler, yıldızlar, altınlar, güçlendiriciler, ayarlar), kendi iCloud hesabında; biz erişemeyiz</td>
+            <td>İlerlemeni yeni bir iPhone veya iPad'de geri almak</td>
+          </tr>
+          <tr>
+            <td>Google Play Faturalandırma (Android)</td>
             <td>Satın alma bilgileri (ürün, satın alma jetonu, sipariş durumu). Ödeme bilgilerin Google'da kalır, biz göremeyiz.</td>
             <td>Altın veya reklamsız oyun gibi uygulama içi satın almaları teslim etmek</td>
           </tr>
           <tr>
-            <td>Google Play Install Referrer ve Uygulama İçi Değerlendirme</td>
+            <td>Apple App Store (iPhone ve iPad)</td>
+            <td>Uygulama içi satın almalar: satın alma bilgileri (ürün, işlem kimliği, satın alma durumu); ödeme bilgilerin Apple'da kalır, biz göremeyiz. Puanlama penceresi: bize bir şey gönderilmez; puanın ve yorumun doğrudan App Store'a gider.</td>
+            <td>Altın veya reklamsız oyun gibi uygulama içi satın almaları teslim etmek; oyunu oyundan çıkmadan puanlayabilmeni sağlamak</td>
+          </tr>
+          <tr>
+            <td>Google Play Install Referrer ve Uygulama İçi Değerlendirme (Android)</td>
             <td>Install Referrer: oyunu kurduğun Play bağlantısının yönlendirme bilgisi; kurulumdan sonra bir kez okunur, kısaltılmış hâliyle (kaynak, ortam, kampanya) cihazında tutulur. Uygulama İçi Değerlendirme: bize bir şey gönderilmez; puanın ve yorumun doğrudan Google Play'e gider.</td>
             <td>Oyuncuların nereden geldiğini ölçmek; oyunu oyundan çıkmadan puanlayabilmeni sağlamak</td>
           </tr>
         </table>
       </div>
-      <p>Bu hizmetler Google LLC / Google Ireland Ltd. tarafından sağlanır ve Google'ın koşullarına tabidir: <a href="https://policies.google.com/privacy?hl=tr" rel="noopener">Google Gizlilik Politikası</a>, <a href="https://policies.google.com/technologies/partner-sites?hl=tr" rel="noopener">Google'ın, hizmetlerini kullanan uygulamalardan gelen bilgileri nasıl kullandığı</a>, <a href="https://firebase.google.com/support/privacy" rel="noopener">Firebase gizliliği</a>. Veriler, Amerika Birleşik Devletleri dahil olmak üzere Türkiye dışındaki sunucularda işlenebilir. Bu aktarım, ilgili Google hizmetlerinin koşulları çerçevesinde gerçekleşir.</p>
+      <p>Bu hizmetler Google LLC / Google Ireland Ltd. tarafından sağlanır ve Google'ın koşullarına tabidir: <a href="https://policies.google.com/privacy?hl=tr" rel="noopener">Google Gizlilik Politikası</a>, <a href="https://policies.google.com/technologies/partner-sites?hl=tr" rel="noopener">Google'ın, hizmetlerini kullanan uygulamalardan gelen bilgileri nasıl kullandığı</a>, <a href="https://firebase.google.com/support/privacy" rel="noopener">Firebase gizliliği</a>. Apple hizmetleri (Game Center, iCloud, App Store) Apple Inc. tarafından sağlanır ve <a href="https://www.apple.com/tr/legal/privacy/" rel="noopener">Apple Gizlilik Politikası</a>'na tabidir. Veriler, Amerika Birleşik Devletleri dahil olmak üzere Türkiye dışındaki sunucularda işlenebilir. Bu aktarım, ilgili Google ve Apple hizmetlerinin koşulları çerçevesinde gerçekleşir.</p>
+      <p>Günlük hatırlatmalar cihazında planlanan yerel bildirimlerdir. Anlık bildirim (push) hizmeti kullanılmaz, bildirim jetonu toplanmaz.</p>
 
       <h3>3. Reklamlar ve seçeneklerin</h3>
       <ul>
         <li><strong>AEA, Birleşik Krallık, İsviçre:</strong> oyun ilk açıldığında çıkan onay formu (Google Kullanıcı Mesajlaşma Platformu), kişiselleştirilmiş reklamları kabul etmeni veya reddetmeni sağlar. Reddedersen kişiselleştirilmemiş reklamlar görebilirsin. Formu <em>Ayarlar → Gizlilik tercihleri</em> bölümünden yeniden açabilirsin.</li>
-        <li><strong>Her yerde:</strong> Android ayarlarından (<em>Ayarlar → Google → Reklamlar</em> veya <em>Ayarlar → Gizlilik → Reklamlar</em>) reklam kimliğini sıfırlayabilir, silebilir veya reklam kişiselleştirmesini kapatabilirsin.</li>
+        <li><strong>iPhone ve iPad:</strong> onay adımından sonra iOS, oyunun seni takip edip edemeyeceğini bir kez sorar. İzin vermezsen reklamlar yine gösterilir ama reklam kimliğini (IDFA) kullanmaz. Bu kararı istediğin zaman <em>Ayarlar → Gizlilik ve Güvenlik → Takip</em> bölümünden değiştirebilirsin.</li>
+        <li><strong>Android:</strong> Android ayarlarından (<em>Ayarlar → Google → Reklamlar</em> veya <em>Ayarlar → Gizlilik → Reklamlar</em>) reklam kimliğini sıfırlayabilir, silebilir veya reklam kişiselleştirmesini kapatabilirsin.</li>
         <li>Google Analytics, onay tercihin uygulanana kadar veri toplamaya başlamaz. AEA, Birleşik Krallık ve İsviçre'de reddedersen Analytics cihazında hiçbir tanımlayıcı saklamaz.</li>
         <li>Ödüllü videolar (ör. ekstra atış) her zaman isteğe bağlıdır.</li>
       </ul>
 
       <h3>4. Hukuki dayanak</h3>
-      <p>Kişiselleştirilmiş reklamlar açık rızana dayanır. Kişiselleştirilmemiş reklamlar, analiz, sahteciliğin önlenmesi ve uzaktan yapılandırma ise ücretsiz bir oyunu çalıştırmak, finanse etmek ve geliştirmek konusundaki meşru menfaatimize dayanır (KVKK m. 5/2-f, GDPR m. 6/1-f). Sıralama ve uygulama içi satın almalar, kullanmayı seçtiğin özellikleri sunmak için işlenir. İlerleme yedeği, ilerlemeni güvende tutma konusundaki meşru menfaatimize dayanır.</p>
+      <p>Kişiselleştirilmiş reklamlar açık rızana dayanır. Kişiselleştirilmemiş reklamlar, analiz, sahteciliğin önlenmesi ve uzaktan yapılandırma ise ücretsiz bir oyunu çalıştırmak, finanse etmek ve geliştirmek konusundaki meşru menfaatimize dayanır (KVKK m. 5/2-f, GDPR m. 6/1-f). Sıralama ve uygulama içi satın almalar, kullanmayı seçtiğin özellikleri sunmak için işlenir. Android'deki ilerleme yedeği, ilerlemeni güvende tutma konusundaki meşru menfaatimize dayanır; iPhone ve iPad'de yedek kendi iCloud hesabında durur ve bizim tarafımızdan işlenmez.</p>
 
       <h3>5. Çocuklar</h3>
       <p>Oyun 13 yaşından küçük çocuklara yönelik değildir ve 13 yaşından küçük çocuklardan bilerek kişisel bilgi toplamayız. Bir çocuğun kişisel bilgi paylaştığını düşünüyorsan bize yaz, silinmesine yardımcı olalım.</p>
 
       <h3>6. Saklama süresi</h3>
-      <p>Cihazdaki oyun verileri, oyunu kaldırana veya verilerini temizleyene kadar cihazında kalır. Analiz verileri, Google Analytics'te ayarlanan süre boyunca (en fazla 14 ay) tutulur. Reklamla ilgili veriler Google tarafından kendi politikalarına göre saklanır. Sıralama kaydı, sıralamadan çıkana veya silinmesini isteyene kadar tutulur. İlerleme yedeği, yedeklemeyi kapatana, sıralamadan çıkana veya silinmesini isteyene kadar tutulur ve oyun her yedeklediğinde yenilenir.</p>
+      <p>Cihazdaki oyun verileri, oyunu kaldırana veya verilerini temizleyene kadar cihazında kalır. Analiz verileri, Google Analytics'te ayarlanan süre boyunca (en fazla 14 ay) tutulur. Reklamla ilgili veriler Google tarafından kendi politikalarına göre saklanır. Sıralama kaydı, sıralamadan çıkana veya silinmesini isteyene kadar tutulur. Android'deki ilerleme yedeği, yedeklemeyi kapatana, sıralamadan çıkana veya silinmesini isteyene kadar tutulur ve oyun her yedeklediğinde yenilenir. iPhone ve iPad'de yedek, oyunu kaldırsan da iCloud hesabında kalır; yedeklemeyi oyundan kapatınca silinir. O zamana kadar oyun her yedeklediğinde yenilenir.</p>
 
       <h3>7. Hakların (KVKK m. 11 ve GDPR)</h3>
-      <p>Kişisel verilerinin işlenip işlenmediğini öğrenme, bilgi talep etme, düzeltilmesini veya silinmesini isteme, işlemeye itiraz etme, onayını geri çekme ve veri koruma otoritesine (Türkiye'de Kişisel Verileri Koruma Kurumu) şikâyette bulunma hakkına sahipsin. Senin hakkında tuttuğumuz veriler yalnızca Play Games ile giriş yaptıysan ilerleme yedeğin ve oluşturduysan sıralama kaydındır: kaydı oyunda değiştirebilir veya silebilir, yedeği oyunda silebilir, ikisi için de bize e-posta gönderebilirsin. Diğer talepler yukarıdaki ayarlarla veya doğrudan Google üzerinden en hızlı şekilde karşılanır; yardım gerekirse bize yaz.</p>
+      <p>Kişisel verilerinin işlenip işlenmediğini öğrenme, bilgi talep etme, düzeltilmesini veya silinmesini isteme, işlemeye itiraz etme, onayını geri çekme ve veri koruma otoritesine (Türkiye'de Kişisel Verileri Koruma Kurumu) şikâyette bulunma hakkına sahipsin. Senin hakkında tuttuğumuz veriler yalnızca Android'de Play Games ile giriş yaptıysan ilerleme yedeğin (iPhone ve iPad'de yedek bizde değil, kendi iCloud hesabındadır) ve Play Games veya Game Center ile oluşturduysan sıralama kaydındır: kaydı oyunda değiştirebilir veya silebilir, yedeği oyunda silebilir, ikisi için de bize e-posta gönderebilirsin. Diğer talepler yukarıdaki ayarlarla veya doğrudan Google ya da Apple üzerinden en hızlı şekilde karşılanır; yardım gerekirse bize yaz.</p>
 
       <h3>8. Güvenlik</h3>
-      <p>Google hizmetlerine giden veriler şifreli bağlantılarla iletilir. Sıralama kayıtları ve ilerleme yedekleri Google Cloud Firestore'da tutulur; güvenlik kuralları her oyuncunun yalnızca kendi kaydını yazmasına ve yalnızca kendi yedeğini okumasına izin verir.</p>
+      <p>Google ve Apple hizmetlerine giden veriler şifreli bağlantılarla iletilir. Sıralama kayıtları ve Android ilerleme yedekleri Google Cloud Firestore'da tutulur; güvenlik kuralları her oyuncunun yalnızca kendi kaydını yazmasına ve yalnızca kendi yedeğini okumasına izin verir. iPhone ve iPad'de ilerleme yedeği Apple tarafından senin iCloud hesabında saklanır.</p>
 
       <h3>9. Değişiklikler</h3>
       <p>Bu politikayı, örneğin yeni özellikler veya hizmetler eklediğimizde güncelleyebiliriz. Güncel sürüm yukarıdaki yürürlük tarihiyle belirtilir. Önemli değişiklikleri oyun içinde de duyururuz.</p>
