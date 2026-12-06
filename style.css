@@ -162,6 +162,10 @@ img { max-width: 100%; }
   .orbit img { animation: none; }
   .btn, .app { transition: none; }
 }
+/* Touch screens (iPhone, Android): no lift that sticks after a tap */
+@media (hover: none) {
+  .btn:hover, .app:hover { transform: none; }
+}
 @media (max-width: 860px) {
   .hero { grid-template-columns: 1fr; padding-top: 44px; gap: 28px; text-align: left; }
   .orbit { max-width: 300px; }
