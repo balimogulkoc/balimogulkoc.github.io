@@ -1,29 +1,34 @@
 <!doctype html>
-<html lang="en" data-ui="en" data-title-en="Bubble Odyssey | Velaris Labs" data-title-tr="Bubble Odyssey | Velaris Labs">
+<html lang="en" data-ui="en" data-title-en="Bubble Odyssey: Bubble Shooter | Velaris Labs" data-title-tr="Bubble Odyssey: Balon Patlatma | Velaris Labs">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Bubble Odyssey | Velaris Labs</title>
-  <meta name="description" content="Bubble Odyssey: a colourful bubble shooter with 2000 levels in 100 worlds, by Velaris Labs. Free on Google Play, coming soon to the App Store.">
-  <meta name="theme-color" content="#070a1c">
+  <title>Bubble Odyssey: Bubble Shooter | Velaris Labs</title>
+  <meta name="description" content="Relaxing offline bubble shooter: aim, match 3 and pop bubbles across 2000 levels in 100 worlds. Free on Google Play. By Velaris Labs.">
+  <meta name="theme-color" content="#1b1140">
+  <link rel="canonical" href="https://balimogulkoc.github.io/bubble-odyssey/">
   <meta property="og:type" content="website">
-  <meta property="og:title" content="Bubble Odyssey">
-  <meta property="og:description" content="A colourful bubble shooter with 2000 levels in 100 worlds. Free on Google Play, coming soon to the App Store.">
-  <meta property="og:image" content="https://balimogulkoc.github.io/bubble-odyssey/icon.png">
+  <meta property="og:site_name" content="Velaris Labs">
+  <meta property="og:title" content="Bubble Odyssey: Bubble Shooter">
+  <meta property="og:description" content="Relaxing offline bubble shooter: aim, match 3 and pop bubbles across 2000 levels.">
+  <meta property="og:url" content="https://balimogulkoc.github.io/bubble-odyssey/">
+  <meta property="og:image" content="https://balimogulkoc.github.io/bubble-odyssey/img/og.jpg">
   <link rel="icon" href="icon.png">
+  <link rel="apple-touch-icon" href="icon.png">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap">
-  <link rel="stylesheet" href="../style.css">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@500;600;700;800&display=swap">
+  <link rel="stylesheet" href="page.css">
   <script src="../site.js"></script>
 </head>
 <body>
-  <header class="nav">
-    <div class="nav-in">
-      <a class="brand" href="../" aria-label="Velaris Labs home">
-        <svg viewBox="0 0 40 40" aria-hidden="true"><path d="M20 3 L23.2 16.8 L37 20 L23.2 23.2 L20 37 L16.8 23.2 L3 20 L16.8 16.8 Z" fill="#d8b45f"/><circle cx="31" cy="9" r="1.6" fill="#eceeff"/></svg>
+  <header class="top">
+    <div class="wrap">
+      <a class="brand" href="../" aria-label="Velaris Labs">
+        <svg viewBox="0 0 40 40" aria-hidden="true"><path d="M20 3 L23.2 16.8 L37 20 L23.2 23.2 L20 37 L16.8 23.2 L3 20 L16.8 16.8 Z" fill="currentColor"/></svg>
         <span>Velaris Labs</span>
       </a>
+      <a class="all" href="../#apps"><span lang="en">All apps</span><span lang="tr">Tüm uygulamalar</span></a>
       <div class="lang" role="group" aria-label="Language / Dil">
         <button type="button" data-set-lang="en" aria-pressed="true">EN</button>
         <button type="button" data-set-lang="tr" aria-pressed="false">TR</button>
@@ -31,59 +36,113 @@
     </div>
   </header>
 
-  <div class="doc-head">
-    <img class="logo" src="logo.webp" alt="Bubble Odyssey" width="500" height="250">
-    <p class="lede">
-      <span lang="en">Aim, match three and watch whole clusters fall. 2000 levels across 100 worlds, each with its own painted scene.</span>
-      <span lang="tr">Nişan al, üç rengi eşleştir ve koca kümelerin düşüşünü izle. Her biri kendi resimli sahnesine sahip 100 dünyada 2000 seviye.</span>
-    </p>
-    <span class="badge live"><span lang="en">On Google Play</span><span lang="tr">Google Play'de</span></span>
-    <span class="badge soon"><span lang="en">App Store: coming soon</span><span lang="tr">App Store: yakında</span></span>
-    <p class="play-cta">
-      <a class="btn gold" href="https://play.google.com/store/apps/details?id=com.bubbleodyssey.game" rel="noopener">
-        <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M6 3.6v16.8c0 .8.9 1.3 1.6.9l13.3-8.4a1 1 0 0 0 0-1.7L7.6 2.8C6.9 2.3 6 2.8 6 3.6z"/></svg>
-        <span lang="en">Get it on Google Play</span><span lang="tr">Google Play'den indir</span>
-      </a>
-    </p>
-  </div>
+  <main>
+    <section class="hero" aria-labelledby="title">
+      <div class="mascot m1" aria-hidden="true"><img src="img/m-green.webp" alt="" width="220" height="217"></div>
+      <div class="mascot m2" aria-hidden="true"><img src="img/m-pink.webp" alt="" width="220" height="190"></div>
+      <div class="mascot m3" aria-hidden="true"><img src="img/m-yellow.webp" alt="" width="216" height="220"></div>
+      <div class="mascot m4" aria-hidden="true"><img src="img/m-turquoise.webp" alt="" width="220" height="196"></div>
+      <div class="wrap">
+        <img class="logo" src="logo.webp" alt="Bubble Odyssey" width="1774" height="887">
+        <h1 id="title"><span lang="en">Bubble Odyssey: Bubble Shooter</span><span lang="tr">Bubble Odyssey: Balon Patlatma</span></h1>
+        <p class="tagline"><span lang="en">Relaxing offline bubble shooter: aim, match 3 and pop bubbles across 2000 levels</span><span lang="tr">Nişan al, 3 aynı rengi eşleştir, 100 dünyada 2000 seviyede balon patlat!</span></p>
+        <div class="badges">
+          <span class="badge live"><span lang="en">On Google Play</span><span lang="tr">Google Play'de</span></span>
+          <span class="badge"><span lang="en">App Store: coming soon</span><span lang="tr">App Store: yakında</span></span>
+          <span class="badge"><span lang="en">Free · Offline</span><span lang="tr">Ücretsiz · İnternetsiz</span></span>
+        </div>
+        <a class="btn-play" href="https://play.google.com/store/apps/details?id=com.bubbleodyssey.game" rel="noopener">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M6 3.6v16.8c0 .8.9 1.3 1.6.9l13.3-8.4a1 1 0 0 0 0-1.7L7.6 2.8C6.9 2.3 6 2.8 6 3.6z"/></svg>
+          <span lang="en">Get it on Google Play</span><span lang="tr">Google Play'den indir</span>
+        </a>
+      </div>
+    </section>
 
-  <main class="page-pad">
-    <article class="paper">
-      <h2><span lang="en">Features</span><span lang="tr">Özellikler</span></h2>
-      <ul lang="en">
-        <li>2000 levels in 100 worlds, each world ending with a chapter finale and a reward chest; every level checked by our level bot so it is always beatable</li>
-        <li>Changing, two-colour, clone, mirror and rainbow bubbles, chains, spider webs, vortexes and living obstacles</li>
-        <li>Rescue the critters, collect colours or reach the big gold coin</li>
-        <li>Bomb and spaceship power meters, plus lightning, laser and colour-ball boosters</li>
-        <li>Daily puzzle, daily quests, a leaderboard and achievements</li>
-        <li>Cloud backup, so your progress moves with you to a new phone</li>
-        <li>Colour-blind mode, Turkish and English</li>
-      </ul>
-      <ul lang="tr">
-        <li>100 dünyada 2000 seviye; her dünya bir final seviyesi ve ödül sandığıyla biter, her seviye seviye botumuzca denenmiştir, yani her zaman geçilebilir</li>
-        <li>Değişen, iki renkli, klon, ayna ve gökkuşağı balonlar, zincirler, örümcek ağları, girdaplar ve canlı engeller</li>
-        <li>Yaratıkları kurtar, renkleri topla ya da büyük altın paraya ulaş</li>
-        <li>Bomba ve uzay gemisi güç göstergeleri; şimşek, lazer ve renk topu güçlendiricileri</li>
-        <li>Günlük bulmaca, günlük görevler, sıralama ve başarımlar</li>
-        <li>Bulut yedekleme: yeni telefona geçince ilerlemen seninle gelir</li>
-        <li>Renk körlüğü modu, Türkçe ve İngilizce</li>
-      </ul>
-      <p>
-        <a class="btn" href="privacy.html"><span lang="en">Privacy policy</span><span lang="tr">Gizlilik politikası</span></a>
-      </p>
-    </article>
+    <section aria-labelledby="shots-h">
+      <div class="wrap">
+        <h2 id="shots-h"><span lang="en">Take a peek</span><span lang="tr">Bir göz at</span></h2>
+        <div class="shots" tabindex="0" role="region" aria-label="Screenshots / Ekran görüntüleri">
+      <figure lang="en"><img src="img/en-1-aim.webp" alt="Aim and pop: match 3, pop and drop clusters" width="540" height="960" loading="lazy"></figure>
+      <figure lang="en"><img src="img/en-2-map.webp" alt="Adventure map: 100 worlds, 2000 levels" width="540" height="960" loading="lazy"></figure>
+      <figure lang="en"><img src="img/en-3-rescue.webp" alt="Rescue the critters trapped in the bubbles" width="540" height="960" loading="lazy"></figure>
+      <figure lang="en"><img src="img/en-5-special.webp" alt="Special bubbles and big combos" width="540" height="960" loading="lazy"></figure>
+      <figure lang="en"><img src="img/en-7-quests.webp" alt="Daily quests with a reward chest" width="540" height="960" loading="lazy"></figure>
+      <figure lang="en"><img src="img/en-8-wheel.webp" alt="Lucky Wheel with a free spin every day" width="540" height="960" loading="lazy"></figure>
+      <figure lang="tr"><img src="img/tr-1-aim.webp" alt="Nişan al ve patlat: 3 eşleştir, patlat, kümeleri düşür" width="540" height="960" loading="lazy"></figure>
+      <figure lang="tr"><img src="img/tr-2-map.webp" alt="Macera haritası: 100 dünya, 2000 seviye" width="540" height="960" loading="lazy"></figure>
+      <figure lang="tr"><img src="img/tr-3-rescue.webp" alt="Balonlarda mahsur kalan yavruları kurtar" width="540" height="960" loading="lazy"></figure>
+      <figure lang="tr"><img src="img/tr-5-special.webp" alt="Özel balonlar ve büyük kombolar" width="540" height="960" loading="lazy"></figure>
+      <figure lang="tr"><img src="img/tr-7-quests.webp" alt="Ödül sandıklı günlük görevler" width="540" height="960" loading="lazy"></figure>
+      <figure lang="tr"><img src="img/tr-8-wheel.webp" alt="Her gün bir ücretsiz çevirmeli Şans Çarkı" width="540" height="960" loading="lazy"></figure>
+        </div>
+      </div>
+    </section>
+
+    <section aria-labelledby="feat-h">
+      <div class="wrap">
+        <h2 id="feat-h"><span lang="en">Aim, bounce, pop!</span><span lang="tr">Nişan al, sektir, patlat!</span></h2>
+        <div class="grid">
+          <article class="card g">
+            <h3><span lang="en">2000 hand-tuned levels</span><span lang="tr">Özenle ayarlanmış 2000 seviye</span></h3>
+            <p><span lang="en">100 worlds with their own painted scenes, 20 levels each, with a gentle difficulty curve, breather levels and a chapter finale with a treasure chest. Every level was played and checked by our level bot, so it is always beatable.</span><span lang="tr">Her biri kendi çizimli manzarasına sahip, 20 seviyelik 100 dünya; yumuşak artan zorluk, nefes aldıran bonus seviyeler ve her bölümün sonunda hazine sandığı. Tüm seviyeler seviye botumuz tarafından oynanıp kontrol edildi, hepsi geçilebilir.</span></p>
+          </article>
+          <article class="card o">
+            <h3><span lang="en">Fun to play</span><span lang="tr">Oynaması keyifli</span></h3>
+            <ul lang="en"><li>Drag to aim with a glowing energy-ribbon guide and a ghost bubble that shows exactly where your shot lands</li><li>Bounce shots off the walls for tricky angles</li><li>Tap the bubble wheel to swap your next shot</li><li>Chain pops, falling clusters and rising musical notes on every combo</li></ul>
+            <ul lang="tr"><li>Parlayan enerji şeridiyle sürükleyerek nişan al; hayalet balon atışının tam nereye düşeceğini gösterir</li><li>Zor açılar için duvardan sektir</li><li>Sıradaki atışı değiştirmek için balon çarkına dokun</li><li>Zincirleme patlamalar, düşen kümeler ve her komboda yükselen notalar</li></ul>
+          </article>
+          <article class="card p">
+            <h3><span lang="en">New surprises in every world</span><span lang="tr">Her dünyada yeni sürprizler</span></h3>
+            <p><span lang="en">Chameleon bubbles, two-color bubbles, clones, mirrors, chains, ice, mystery bubbles, rainbow bubbles, stones, bomb bubbles, lasers, spider webs, vortices and more. Later worlds bring living obstacles: a paint roller, a butterfly, a helm, a windmill, a reaper, a bee and a duck egg, each introduced with a picture tutorial.</span><span lang="tr">Değişen, iki renkli, klon, ayna, zincirli, buzlu, gizemli, gökkuşağı, taş, bomba, lazer balonlar, örümcek ağı, girdap ve dahası. İleriki dünyalarda canlı engeller seni bekliyor: rulo fırça, kelebek, dümen, yel değirmeni, biçici, arı ve ördek yumurtası; her biri resimli bir öğreticiyle tanıtılıyor.</span></p>
+          </article>
+          <article class="card b">
+            <h3><span lang="en">Power-ups</span><span lang="tr">Güçlendiriciler</span></h3>
+            <p><span lang="en">Fill the bomb and spaceship meters for free power shots, or use the +3 Shots, Lightning, Laser and Rainbow Ball boosters when a level gets tough.</span><span lang="tr">Bomba ve uzay gemisi göstergelerini doldurup bedava güçlü atışlar kazan; seviye zorlaşınca +3 Atış, Yıldırım, Lazer ve Renkli Top güçlendiricilerini kullan.</span></p>
+          </article>
+          <article class="card v">
+            <h3><span lang="en">Daily fun</span><span lang="tr">Her gün eğlence</span></h3>
+            <ul lang="en"><li>Daily Gift: a 7-day path of rewards that ends in a grand chest</li><li>Daily quest chain with a reward chest</li><li>Lucky Wheel with a free spin every day</li><li>Daily Puzzle with bigger rewards for every day in a row</li><li>Lives refill over time</li></ul>
+            <ul lang="tr"><li>Günlük Hediye: büyük sandıkla biten 7 günlük ödül yolu</li><li>Ödül sandıklı günlük görev zinciri</li><li>Her gün bir ücretsiz çevirme hakkıyla Şans Çarkı</li><li>Her gün seri büyüdükçe artan ödüllü Günün Bulmacası</li><li>Canlar zamanla dolar</li></ul>
+          </article>
+          <article class="card t">
+            <h3><span lang="en">For everyone</span><span lang="tr">Herkes için</span></h3>
+            <ul lang="en"><li>Play offline, no account needed</li><li>Cloud backup with Google Play Games, so a new phone keeps your progress</li><li>Color-blind mode</li><li>13 languages</li></ul>
+            <ul lang="tr"><li>İnternetsiz oynanabilir, hesap gerekmez</li><li>Google Play Games ile bulut yedeği: yeni telefonda ilerlemen kaybolmaz</li><li>Renk körü modu</li><li>13 dil</li></ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section aria-labelledby="det-h">
+      <div class="wrap panel">
+        <h2 id="det-h"><span lang="en">Good to know</span><span lang="tr">Bilmekte fayda var</span></h2>
+        <ul class="facts">
+          <li><b><span lang="en">Price</span><span lang="tr">Fiyat</span></b><span lang="en">Free to play. Contains ads and optional in-app purchases; rewarded ads are always optional.</span><span lang="tr">Ücretsiz. Reklam ve isteğe bağlı uygulama içi satın almalar içerir; ödüllü reklamlar her zaman isteğe bağlıdır.</span></li>
+          <li><b><span lang="en">Offline, no account</span><span lang="tr">İnternetsiz, hesapsız</span></b><span lang="en">Play offline, no account needed.</span><span lang="tr">İnternetsiz oynanabilir, hesap gerekmez.</span></li>
+          <li><b><span lang="en">Cloud backup</span><span lang="tr">Bulut yedeği</span></b><span lang="en">With Google Play Games, so a new phone keeps your progress.</span><span lang="tr">Google Play Games ile: yeni telefonda ilerlemen kaybolmaz.</span></li>
+          <li><b><span lang="en">Accessibility</span><span lang="tr">Erişilebilirlik</span></b><span lang="en">Color-blind mode.</span><span lang="tr">Renk körü modu.</span></li>
+        </ul>
+        <p class="langs"><b><span lang="en">13 languages</span><span lang="tr">13 dil</span>:</b> Türkçe, English, Español, Português, Deutsch, Français, Italiano, Bahasa Indonesia, Русский, 日本語, 한국어, हिन्दी, العربية</p>
+      </div>
+    </section>
+
+    <section class="legal" aria-labelledby="legal-h">
+      <div class="wrap">
+        <h2 id="legal-h"><span lang="en">Legal &amp; contact</span><span lang="tr">Yasal ve iletişim</span></h2>
+        <p><a href="privacy.html"><span lang="en">Privacy policy</span><span lang="tr">Gizlilik politikası</span></a></p>
+        <p><a class="mail" href="mailto:velarislabstudio@gmail.com">velarislabstudio@gmail.com</a>
+          <button class="copy" type="button" data-copy="velarislabstudio@gmail.com"><span lang="en">Copy</span><span lang="tr">Kopyala</span></button></p>
+      </div>
+    </section>
   </main>
 
-  <footer class="foot">
-    <a class="brand" href="../" aria-label="Velaris Labs home">
-      <svg viewBox="0 0 40 40" aria-hidden="true"><path d="M20 3 L23.2 16.8 L37 20 L23.2 23.2 L20 37 L16.8 23.2 L3 20 L16.8 16.8 Z" fill="#d8b45f"/><circle cx="31" cy="9" r="1.6" fill="#eceeff"/></svg>
-      <span>Velaris Labs</span>
-    </a>
-    <nav aria-label="Footer">
-      <a href="../"><span lang="en">All apps</span><span lang="tr">Tüm uygulamalar</span></a>
+  <footer>
+    <div class="wrap">
+      <a href="../"><svg viewBox="0 0 40 40" aria-hidden="true"><path d="M20 3 L23.2 16.8 L37 20 L23.2 23.2 L20 37 L16.8 23.2 L3 20 L16.8 16.8 Z" fill="currentColor"/></svg>Velaris Labs</a>
+      <a href="../#apps"><span lang="en">All apps</span><span lang="tr">Tüm uygulamalar</span></a>
       <a href="mailto:velarislabstudio@gmail.com">velarislabstudio@gmail.com</a>
-    </nav>
-    <span>© <span data-year>2026</span> Velaris Labs</span>
+      <span>© <span data-year>2026</span> Velaris Labs</span>
+    </div>
   </footer>
 </body>
 </html>

@@ -1,0 +1,101 @@
+/* Köprü Ustası / Bridge Builder page. Look taken from the game (prototip/index.html :root):
+   --ink #3B3B4F, --sky #CDEBFF, --paper #FFF, --cream #F3EEE4, --lip #D9CBB0, --sun #FFD23F / #E0B300,
+   --go #3DD68C / #1FAF6A, --coral #F0503F. Fonts: Baloo 2 (display) + Nunito (text). Cards sit on a 6px "lip" shadow like the game's buttons. */
+:root {
+  --ink: #3B3B4F; --ink-soft: #55556b; --sky: #CDEBFF; --paper: #fff; --cream: #F3EEE4; --lip: #D9CBB0;
+  --sun: #FFD23F; --sun-lip: #E0B300; --go: #3DD68C; --go-lip: #1FAF6A; --go-ink: #0F3D25;
+  --coral: #F0503F; --coral-lip: #B83526; --wood: #FFE7B8; --wood-lip: #E39A45; --blue: #1c4fb0;
+  --font: "Nunito", "Baloo 2", "Trebuchet MS", system-ui, sans-serif;
+  --display: "Baloo 2", "Nunito", "Trebuchet MS", system-ui, sans-serif;
+}
+html[data-ui="tr"] [lang="en"], html[data-ui="en"] [lang="tr"] { display: none !important; }
+*, *::before, *::after { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body { margin: 0; overflow-x: hidden; background: var(--cream); color: var(--ink); font-family: var(--font); font-weight: 600; font-size: 1.08rem; line-height: 1.55; }
+img { max-width: 100%; height: auto; }
+a { color: inherit; }
+:focus-visible { outline: 3px solid var(--blue); outline-offset: 3px; border-radius: 8px; }
+.wrap { width: min(1100px, 100% - 2rem); margin-inline: auto; }
+
+.top { position: sticky; top: 0; z-index: 20; background: var(--ink); color: #fff; }
+.top .wrap { display: flex; align-items: center; gap: .75rem; min-height: 56px; flex-wrap: wrap; padding-block: .25rem; }
+.brand { display: inline-flex; align-items: center; gap: .5rem; min-height: 44px; font-family: var(--display); font-weight: 800; text-decoration: none; margin-right: auto; }
+.brand svg { width: 24px; height: 24px; color: var(--sun); }
+.top a.all { display: inline-flex; align-items: center; min-height: 44px; padding: 0 .5rem; text-decoration: none; font-weight: 700; }
+.top a.all:hover { text-decoration: underline; }
+.lang { display: inline-flex; background: rgba(255, 255, 255, .14); border-radius: 999px; padding: 3px; }
+.lang button { font: inherit; font-family: var(--display); font-weight: 800; color: #fff; background: none; border: 0; border-radius: 999px; min-width: 44px; min-height: 40px; cursor: pointer; }
+.lang button[aria-pressed="true"] { background: var(--sun); color: var(--ink); box-shadow: 0 3px 0 var(--sun-lip); }
+
+/* hero: painted Bosphorus sunset from the game */
+.hero { position: relative; color: #fff; text-align: center; padding: 2.5rem 0 3.5rem; background: #3a2d5a url("img/hero.webp") center / cover; isolation: isolate; }
+.hero::before { content: ""; position: absolute; inset: 0; z-index: -1; background: linear-gradient(rgba(35, 28, 62, .45), rgba(35, 28, 62, .68)); }
+.hero-in { display: grid; gap: 1rem; align-items: center; grid-template-columns: 1fr; justify-items: center; }
+.hero .logo { width: min(520px, 90%); filter: drop-shadow(0 6px 14px rgba(0, 0, 0, .45)); }
+h1 { margin: 0; font-family: var(--display); font-weight: 800; font-size: clamp(1.8rem, 5.6vw, 3rem); line-height: 1.1; text-shadow: 0 3px 0 rgba(35, 28, 62, .9), 0 8px 20px rgba(0, 0, 0, .5); text-wrap: balance; }
+.tagline { margin: 0; max-width: 36rem; font-size: 1.2rem; font-weight: 700; text-shadow: 0 2px 8px rgba(0, 0, 0, .7); }
+.badges { display: flex; flex-wrap: wrap; gap: .6rem; justify-content: center; }
+.badge { display: inline-flex; align-items: center; min-height: 36px; padding: 0 1rem; border-radius: 999px; font-family: var(--display); font-weight: 800; font-size: 1rem; background: var(--paper); color: var(--ink); box-shadow: 0 4px 0 var(--lip); }
+.badge.live { background: var(--go); color: var(--go-ink); box-shadow: 0 4px 0 var(--go-lip); }
+.btn-play { display: inline-flex; align-items: center; justify-content: center; gap: .6rem; min-height: 60px; padding: 0 2rem; font-family: var(--display); font-size: 1.4rem; font-weight: 800; text-decoration: none; color: var(--go-ink); background: var(--go); border-radius: 22px; box-shadow: 0 7px 0 var(--go-lip), 0 14px 24px rgba(0, 0, 0, .35); transition: transform .12s, box-shadow .12s; }
+.btn-play svg { width: 28px; height: 28px; }
+.btn-play:hover { transform: translateY(-2px); }
+.btn-play:active { transform: translateY(5px); box-shadow: 0 2px 0 var(--go-lip); }
+.riza { display: none; }
+@media (min-width: 900px) {
+  .hero-in { grid-template-columns: 1fr 190px; justify-items: stretch; text-align: center; }
+  .hero-in .main { display: grid; gap: 1rem; justify-items: center; }
+  .riza { display: block; width: 190px; filter: drop-shadow(0 8px 14px rgba(0, 0, 0, .5)); }
+}
+
+section { padding: 2.75rem 0 1rem; }
+h2 { margin: 0 0 1.25rem; text-align: center; font-family: var(--display); font-weight: 800; font-size: clamp(1.6rem, 4.5vw, 2.3rem); line-height: 1.15; }
+h2 mark { background: none; color: #a67c00; }
+.lead { text-align: center; max-width: 40rem; margin: -.5rem auto 1.5rem; color: var(--ink-soft); }
+
+/* screenshots */
+.shots { display: flex; gap: 1rem; overflow-x: auto; scroll-snap-type: x mandatory; padding: .5rem .25rem 1.25rem; scrollbar-color: var(--wood-lip) transparent; }
+.shots figure { margin: 0; flex: 0 0 min(560px, 84vw); scroll-snap-align: center; }
+.shots img { display: block; width: 100%; border-radius: 22px; border: 5px solid var(--paper); box-shadow: 0 6px 0 var(--lip); background: var(--sky); }
+
+/* worlds */
+.worlds { display: grid; gap: 1rem; grid-template-columns: repeat(auto-fill, minmax(min(100%, 230px), 1fr)); list-style: none; margin: 0; padding: 0; }
+.world { background: var(--paper); border-radius: 20px; box-shadow: 0 6px 0 var(--lip); overflow: hidden; }
+.world img { display: block; width: 100%; aspect-ratio: 3 / 2; object-fit: cover; }
+.world .txt { padding: .55rem .9rem .8rem; }
+.world b { display: flex; align-items: center; gap: .5rem; font-family: var(--display); font-size: 1.15rem; line-height: 1.2; font-weight: 800; }
+.world b i { font-style: normal; flex: none; min-width: 30px; height: 30px; padding: 0 6px; border-radius: 10px; background: var(--sun); box-shadow: 0 3px 0 var(--sun-lip); display: grid; place-items: center; font-size: .95rem; }
+.world p { margin: .3rem 0 0; font-size: .95rem; line-height: 1.35; color: var(--ink-soft); }
+
+/* features */
+.grid { display: grid; gap: 1.1rem; grid-template-columns: repeat(auto-fit, minmax(min(100%, 320px), 1fr)); }
+.card { background: var(--paper); border-radius: 22px; box-shadow: 0 6px 0 var(--lip); padding: 1.1rem 1.3rem 1.2rem; border-top: 8px solid var(--sun); }
+.card:nth-child(3n+2) { border-top-color: var(--go); }
+.card:nth-child(3n) { border-top-color: var(--coral); }
+.card h3 { margin: 0 0 .4rem; font-family: var(--display); font-size: 1.3rem; line-height: 1.2; font-weight: 800; }
+.card p { margin: 0; }
+
+/* unlock */
+.unlock { background: var(--wood); border: 4px solid var(--wood-lip); border-radius: 26px; box-shadow: 0 6px 0 var(--wood-lip); padding: clamp(1rem, 3vw, 2rem); }
+.unlock p { margin: 0 0 .7rem; }
+.facts { list-style: none; margin: 0; padding: 0; display: grid; gap: .8rem; grid-template-columns: repeat(auto-fit, minmax(min(100%, 260px), 1fr)); }
+.facts li { background: var(--paper); border-radius: 16px; box-shadow: 0 4px 0 var(--lip); padding: .7rem 1rem; }
+.facts b { display: block; font-family: var(--display); font-weight: 800; color: #8a5a00; }
+.langs { text-align: center; margin: 1.25rem 0 0; }
+
+.legal { text-align: center; padding-bottom: 2rem; }
+.legal a { font-weight: 800; color: var(--blue); }
+.legal p { margin: .4rem 0; }
+.legal a.mail { display: inline-block; padding: .5rem 0; }
+.copy { font: inherit; font-family: var(--display); font-weight: 800; min-height: 44px; margin-left: .5rem; padding: 0 1rem; border-radius: 999px; border: 0; background: var(--sun); color: var(--ink); box-shadow: 0 4px 0 var(--sun-lip); cursor: pointer; }
+.copy.copied { background: var(--go); color: var(--go-ink); box-shadow: 0 4px 0 var(--go-lip); }
+footer { background: var(--ink); color: #fff; padding: 1.5rem 0 2rem; text-align: center; font-size: 1rem; }
+footer .wrap { display: flex; flex-wrap: wrap; gap: .5rem 1.25rem; justify-content: center; align-items: center; }
+footer a { display: inline-flex; align-items: center; min-height: 44px; }
+footer svg { width: 22px; height: 22px; color: var(--sun); margin-right: .4rem; }
+
+@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } .btn-play { transition: none; } }
+
+/* Small phones: keep the top bar on one line; the Velaris Labs mark already links back to all apps */
+.top .brand, .top .all { white-space: nowrap; }
+@media (max-width: 520px) { .top .all { display: none !important; } }
