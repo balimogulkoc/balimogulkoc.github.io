@@ -1,0 +1,19 @@
+# Cloudflare Pages (velarislabs.pages.dev) only; GitHub Pages ignores this file.
+# These folders are separate GitHub Pages project sites that exist only under balimogulkoc.github.io,
+# so the same paths on the Cloudflare copy are sent there (Play listings link to the github.io URLs).
+/astria-privacy             https://balimogulkoc.github.io/astria-privacy/              301
+/astria-privacy/*           https://balimogulkoc.github.io/astria-privacy/:splat        301
+/liyakat-privacy            https://balimogulkoc.github.io/liyakat-privacy/             301
+/liyakat-privacy/*          https://balimogulkoc.github.io/liyakat-privacy/:splat       301
+/namaz-hocasi-privacy       https://balimogulkoc.github.io/namaz-hocasi-privacy/        301
+/namaz-hocasi-privacy/*     https://balimogulkoc.github.io/namaz-hocasi-privacy/:splat  301
+/tarolya-privacy            https://balimogulkoc.github.io/tarolya-privacy/             301
+/tarolya-privacy/*          https://balimogulkoc.github.io/tarolya-privacy/:splat       301
+/taktika-privacy            https://balimogulkoc.github.io/taktika-privacy/             301
+/taktika-privacy/*          https://balimogulkoc.github.io/taktika-privacy/:splat       301
+/haklarim-privacy           https://balimogulkoc.github.io/haklarim-privacy/            301
+/haklarim-privacy/*         https://balimogulkoc.github.io/haklarim-privacy/:splat      301
+/peradosyalari-privacy      https://balimogulkoc.github.io/peradosyalari-privacy/       301
+/peradosyalari-privacy/*    https://balimogulkoc.github.io/peradosyalari-privacy/:splat 301
+/paemsinavi                 https://balimogulkoc.github.io/paemsinavi/                  301
+/paemsinavi/*               https://balimogulkoc.github.io/paemsinavi/:splat            301
