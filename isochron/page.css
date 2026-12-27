@@ -49,6 +49,7 @@ a:focus-visible, button:focus-visible, .strip:focus-visible { outline: 3px solid
 h1 { margin: 4px 0 0; font: 300 clamp(32px, 6vw, 52px)/1.1 var(--sans); letter-spacing: -0.03em; text-wrap: balance; }
 h1 strong { font-weight: 600; }
 .tagline { margin: 0; font-size: 19px; color: var(--text); max-width: 32em; }
+.alt-name { margin: 10px 0 0; color: var(--text2); font-size: 16px; }
 .rule { width: 56px; height: 2px; background: linear-gradient(90deg, var(--accent), transparent); border: 0; margin: 0; }
 .badges { display: flex; flex-wrap: wrap; gap: 10px; }
 .badge { display: inline-flex; align-items: center; gap: 8px; min-height: 34px; padding: 0 14px; border-radius: 999px; font-size: 13px; font-weight: 700; border: 1px solid var(--border-strong); background: var(--surface); color: var(--text); }
