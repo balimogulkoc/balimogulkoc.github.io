@@ -53,6 +53,9 @@ h1 em{display:block;font-style:normal;background:var(--goldgrad);-webkit-backgro
 .btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:52px;padding:0 26px;border-radius:999px;text-decoration:none;font-weight:800;font-size:16px;color:#fff;background:var(--grad);box-shadow:0 8px 28px rgba(219,39,119,.35)}
 .btn:hover{color:#fff;filter:brightness(1.1)}
 .btn svg{width:22px;height:22px}
+/* store buttons: side by side, stacked at equal width on phones */
+.stores{display:flex;flex-wrap:wrap;gap:14px}
+@media (max-width:560px){.stores .btn{flex:1 1 100%;max-width:24rem}}
 .btn.ghost{background:transparent;border:1px solid var(--border2);box-shadow:none;color:var(--text);font-weight:700}
 
 /* sections */
